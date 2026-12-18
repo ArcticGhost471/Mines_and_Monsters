@@ -104,7 +104,7 @@
                     <br>
                     <p><b>Move.</b> The warden moves up to its speed.</p>
                     <p><b>Slam.</b> The warden makes one slam attack.</p>
-                    <p><b>Mind Alteration (Costs 2 Actions).</b> The warden alters the mind of a creature it can sense within 120 feet. The creature must make succeed on a DC 17 Wisdom saving throw or take 13 (3d8) psychic damage and become confused for 1 minute. While confused in this way, the creature can't take bonus actions or reactions and must roll a d10 at the start of its turn to determine its behavior (as per the confusion spell). At the end of each of its turns, an affected target repeats the save, ending the effect on itself on a success.</p>
+                    <p><b>Mind Alteration (Costs 2 Actions).</b> The warden alters the mind of a creature it can sense within 120 feet. The creature must succeed on a DC 17 Wisdom saving throw. On a failed save, the creature takes 13 (3d8) psychic damage, can't take reactions until the start of its next turn and rolls a d8 to determine what it does during that turn. On a 1 to 4, the creature does nothing. On a 5 or 6, the creature takes no action but uses all its movement to move in a random direction. On a 7 or 8, the creature makes one melee attack against a random creature, or it does nothing if no creature is within reach.</p>
                 </div>
                 <div class="stat_block_parchment"></div>
                 <br>
@@ -118,7 +118,7 @@
                     <ul>
                         <li><b>Aberrant Ping.</b> The warden emits burst of psionic static. which travels up to 120 feet of it. Each creature within 120 feet of the warden must make a DC 15 Wisdom saving throw, taking 10 (3d6) psychic damage on a failed save or half as much on a successful one. The warden instantly becomes aware of the location of the closest creature that failed the save.</li>
                         <!--<li><b>Shifting Sculk.</b> Sculk writhes and molds in a 20-foot radius centered on a point in the ground the warden can sense within 120 feet of it, surging upwards into tendrils of pulsing biomass. The area becomes difficult terrain and each creature there must succeed on a DC 15 Strength saving throw or be restrained by the sculk. A creature can be freed if it or another creature takes an action to make a DC 15 Strength check and succeeds. The sculk retracts when the warden uses this lair action again or when the warden dies.</li>-->
-                        <li><b>Sculk Jaw.</b> Rows of teeth emerge from the sculk to bite at a creature the warden can sense within 120 feet of it.The warden makes one melee attack roll (+7 to hit) against each target. On a hit, the target takes 10 (3d6) piercing damage.</li>
+                        <li><b>Sculk Jaw.</b> Rows of teeth emerge from the sculk to bite at a creature the warden can sense within 120 feet of it. The warden makes one melee attack roll (+7 to hit) against each target. On a hit, the target takes 10 (3d6) piercing damage.</li>
                         <!--<li><b>Soul Cyclone.</b> The trapped souls within the warden's chest cavity erupt in a wailing storm in a 60-foot radius sphere centered on the warden. Each creature in that sphere must make a DC 15 Constitution saving throw, taking 10 (3d6) necrotic damage on a failed save, or half as much on a successful one. The storm persists until initiative count 20 on the next round, dimming bright light in the area and causing creatures within it to have disadvantage on saving throws against being frightened.</li>-->
                     </ul>
                     <br>
@@ -185,8 +185,8 @@
                         <tr class="bottom">
                             <td class="ability_bottom">INT</td>
                             <td class="score_bottom">6</td>
-                            <td>+2</td>
-                            <td>+2</td>
+                            <td>-2</td>
+                            <td>-2</td>
                             <td></td>
                             <td class="ability_bottom">WIS</td>
                             <td class="score_bottom">16</td>
@@ -236,7 +236,11 @@
                     <br>
                     <p><i><b>Brutal Swing.</b></i> The warden moves up to half its Speed, and it makes one Slam attack.</p>
                     <br>
-                    <p><i><b>Mind Alteration.</b> Wisdom Saving Throw:</i> DC 17, a creature the warden can sense within 120 feet. <i>Failure:</i> 13 (3d8) psychic damage and the target becomes confused until the end of their next turn. While confused in this way, the target can't take bonus actions or reactions and must roll a d10 at the start of its turn to determine its behavior (as per the confusion spell). <i>Failure or Success:</i> The warden can't take this action again until the start of its next turn.</p>
+                    <p><i><b>Mind Alteration.</b> Wisdom Saving Throw:</i> DC 17, a creature the warden can sense within 120 feet. <i>Failure:</i> 13 (3d8) psychic damage, the target can't take Reactions until the start of the umber hulk's next turn, and the target rolls 1d8 to determine what it does on its next turn:</p>
+                    <p><b>1-4:</b> The target does nothing.</p>
+                    <p><b>5-6:</b> The target takes no action or Bonus Action and uses all its movement to move in a random direction.</p>
+                    <p><b>7-8:</b> The target makes a melee attack against a random creature within its reach or does nothing if it can't make such an attack.</p>
+                    <p><i>Failure or Success:</i> The warden can't take this action again until the start of its next turn.</p>
                 </div>
                 <br>
                 <div class="text">
